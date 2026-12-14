@@ -1,3 +1,13 @@
+> [!WARNING]
+> **WORK IN PROGRESS — NOT READY FOR USE.**
+>
+> This repository is under active development and is not yet complete.
+> Core functionality is not implemented. It is provided for development
+> and reference purposes only. **Do not use it in production or rely on it
+> for actual workloads.**
+
+---
+
 # openxe
 
 **openxe** is a Python library for extracting structured Business Intelligence (BI) elements from natural-language analytics requests.
